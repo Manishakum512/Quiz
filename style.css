@@ -1,0 +1,74 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(233, 233, 233);
+    
+}
+
+.calculator{
+
+    width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 5px 8px 20px rgb(253, 252, 252);
+ 
+    
+}
+
+
+
+h1{
+    text-align: center;
+    color: #333;
+}
+
+.question{
+    margin-bottom: 10px;
+}
+
+.question p{
+    font-weight: bold;
+    color:#1a1919;
+}
+
+
+
+label{
+    display: block;
+    margin: 5px ;
+}
+
+input{
+    margin-right: 8px;
+    color: #333;
+}
+
+.submit-btn{
+      width: 100%;
+    padding: 10px;
+    background: #4facfe;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    
+}
+
+.result {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#out {
+    font-size: 18px;
+    font-weight: bold;
+    color: green;
+}
+
+
+
+
